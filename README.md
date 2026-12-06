@@ -63,7 +63,7 @@ I enjoy building **AI-powered applications and practical software solutions** wh
 - 🧬 **Lung Tumor Classification using CNN**
   - CNN-based medical image classification with Grad-CAM explainability.
 
-- 📝 **AI-Based Essay Grading System**
+- 📝 **[AI-Based Essay Grading System](https://github.com/SiddheshPardale/YOUR-REPOSITORY-NAME)**
   - NLP-based essay evaluation using TF-IDF and Random Forest.
 
 - 💼 **Job Application Tracker**
