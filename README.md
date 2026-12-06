@@ -48,8 +48,14 @@ I enjoy building **AI-powered applications and practical software solutions** wh
 ### 🛠️ Languages & Tools
 
 <!-- ROTATION EFFECT: one animated image (assets/skills-sphere.svg), the only addition to this README -->
+<h2 align="center">⚡ My Technology Stack</h2>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SiddheshPardale/SiddheshPardale/skills-sphere.svg" width="700" alt="My rotating tech stack"/>
+  <img
+    src="./skills-sphere-transparent.svg"
+    width="700"
+    alt="Rotating Technology Stack"
+  />
 </p>
 
 <p align="left">
