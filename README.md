@@ -49,7 +49,7 @@ I enjoy building **AI-powered applications and practical software solutions** wh
 
 <!-- ROTATION EFFECT: one animated image (assets/skills-sphere.svg), the only addition to this README -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SiddheshPardale/SiddheshPardale/main/assets/skills-sphere.svg" width="700" alt="My rotating tech stack"/>
+  <img src="https://raw.githubusercontent.com/SiddheshPardale/SiddheshPardale/skills-sphere.svg" width="700" alt="My rotating tech stack"/>
 </p>
 
 <p align="left">
