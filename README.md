@@ -50,7 +50,7 @@ I enjoy building **AI-powered applications and practical software solutions** wh
 <!-- Rotating skills sphere: GIF preview that links to the interactive page on GitHub Pages -->
 <p align="center">
   <a href="https://siddheshpardale.github.io/skills/" target="_blank">
-    <img src="https://raw.githubusercontent.com/SiddheshPardale/SiddheshPardale/main/assets/skills-sphere.gif" width="420" alt="Rotating skills sphere - click to explore my skills"/>
+    <img src="https://raw.githubusercontent.com/SiddheshPardale/SiddheshPardale/main/index (2).html" width="420" alt="Rotating skills sphere - click to explore my skills"/>
   </a>
   <br/>
   <sub>👆 Click the sphere to open the interactive version, where every skill is clickable</sub>
