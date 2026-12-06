@@ -63,16 +63,16 @@ I enjoy building **AI-powered applications and practical software solutions** wh
 - 🧬 **Lung Tumor Classification using CNN**
   - CNN-based medical image classification with Grad-CAM explainability.
 
-- 📝 **[AI-Based Essay Grading System](https://github.com/SiddheshPardale/YOUR-REPOSITORY-NAME)**
+- 📝 **[AI-Based Essay Grading System](https://github.com/SiddheshPardale/AI-Based-Essay-Grading-System)**
   - NLP-based essay evaluation using TF-IDF and Random Forest.
 
-- 💼 **Job Application Tracker**
+- 💼 **[Job Application Tracker](https://github.com/SiddheshPardale/Project-Based-Learning/tree/main/PBL%20Task1%20(CRUD%20Based%20Project))**
   - Python-based application tracking with Excel export.
 
-- 🎫 **IT HelpDesk Ticket System**
+- 🎫 **[IT HelpDesk Ticket System](https://github.com/SiddheshPardale/IT-HelpDesk-Ticket-System))**
   - Database-driven ticket management system using Python and SQLite.
 
-- 😊 **Emoji-fy**
+- 😊 **Emoji-fy-Detection**
   - Facial emotion detection using OpenCV and MediaPipe.
 
 
