@@ -52,7 +52,7 @@ I enjoy building **AI-powered applications and practical software solutions** wh
 
 <p align="center">
   <img
-    src="./skills-sphere-transparent.svg"
+    src="./skills-sphere-earth-connected-twinkle.svg"
     width="700"
     alt="Rotating Technology Stack"
   />
