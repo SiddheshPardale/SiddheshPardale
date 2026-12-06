@@ -61,10 +61,19 @@ I enjoy building **AI-powered applications and practical software solutions** wh
 ### 🚀 Featured Projects
 
 - 🧬 **Lung Tumor Classification using CNN**
+  - CNN-based medical image classification with Grad-CAM explainability.
+
 - 📝 **AI-Based Essay Grading System**
-- 😊 **Emoji-fy Detection**
+  - NLP-based essay evaluation using TF-IDF and Random Forest.
+
 - 💼 **Job Application Tracker**
+  - Python-based application tracking with Excel export.
+
 - 🎫 **IT HelpDesk Ticket System**
+  - Database-driven ticket management system using Python and SQLite.
+
+- 😊 **Emoji-fy**
+  - Facial emotion detection using OpenCV and MediaPipe.
 
 
 <div align="center">
