@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner (7).svg" alt="Siddhesh Pardale - Computer Science Engineer" width="100%"/>
+  <img src="banner%20(7).svg" alt="Siddhesh Pardale - Computer Science Engineer" width="100%"/>
 </p>
 <h1 align="center">Hi 👋, I'm Siddhesh Pardale</h1>
 <h3 align="center">Aspiring Software Developer | Python | AI/ML | Backend Development</h3>
@@ -47,7 +47,17 @@ I enjoy building **AI-powered applications and practical software solutions** wh
   
 ### 🛠️ Languages & Tools
 
-<p align="left">
+<!-- Rotating skills sphere: GIF preview that links to the interactive page on GitHub Pages -->
+<p align="center">
+  <a href="https://siddheshpardale.github.io/skills/" target="_blank">
+    <img src="https://raw.githubusercontent.com/SiddheshPardale/SiddheshPardale/main/assets/skills-sphere.gif" width="420" alt="Rotating skills sphere - click to explore my skills"/>
+  </a>
+  <br/>
+  <sub>👆 Click the sphere to open the interactive version, where every skill is clickable</sub>
+</p>
+
+<!-- Clickable icon row (always works, even without the sphere) -->
+<p align="center">
 
 <!-- Languages -->
 <a href="https://www.python.org/" target="_blank" rel="noreferrer">
