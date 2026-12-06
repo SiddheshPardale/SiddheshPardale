@@ -5,7 +5,7 @@
 <h3 align="center">Aspiring Software Developer | Python | AI/ML | Backend Development</h3>
 
 
-<img align="right" alt="Coding" width="400" src="assets/Coding.gif">
+<img align="right" alt="Coding" width="350" src="assets/Coding.gif">
 
 - 🎓 Computer Science Graduate from **MIT World Peace University**
 - 💼 Currently seeking a **fresher opportunity in Software Development**
